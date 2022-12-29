@@ -7,7 +7,7 @@ The alternative, is to have a `get_mesh` method on the root node that returns th
 
 
 
-Thanks to @idbrii the addon finds the first non-empty mesh to get a preview from.
+Thanks to [idbrii](https://github.com/idbrii) the addon finds the first non-empty mesh to get a preview from.
 
 # Imports
 
