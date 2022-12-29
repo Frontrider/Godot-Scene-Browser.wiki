@@ -1,8 +1,13 @@
 # Previews
 
-For previews to generate, the imported scene MUST have a mesh at it's root. This is because the plugin uses `EditorInterface.make_mesh_previews` to create the thumbnails, and it looks at the root node's `mesh` field to get what it needs.
+The plugin uses `EditorInterface.make_mesh_previews` to create the thumbnails,and it will try to find the first non-empty mesh in the scene.
+Any component that has more than one mesh creating its visuals will only have a partial preview.
 
 The alternative, is to have a `get_mesh` method on the root node that returns the mesh the preview should be made out of. This method might still be bugged, but should work.
+
+
+
+Thanks to @idbrii the addon finds the first non-empty mesh to get a preview from.
 
 # Imports
 
